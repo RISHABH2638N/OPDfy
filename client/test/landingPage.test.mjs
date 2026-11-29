@@ -21,7 +21,7 @@ test("landing renders bilingual patient dashboard guidance and portal links with
           const html=renderToStaticMarkup(<LanguageProvider><MemoryRouter><LandingPage/></MemoryRouter></LanguageProvider>);
           for(const route of ['/patient-login','/clinic/register','/login','/platform/login','/support','/privacy','/terms']) assert.ok(html.includes('href="'+route+'"'),route);
           assert.doesNotMatch(html,/op-patient-card|op-queue-code/); assert.match(html,/aria-labelledby="op-patient-overview-title"/); assert.match(html,/aria-labelledby="op-demo-title"/);
-          for(const amount of ['₹1,299','₹1,899','₹3,499','₹1,999']) assert.ok(html.includes(amount),amount);
+          for(const amount of ['₹1,299','₹1,899','₹3,499','₹0']) assert.ok(html.includes(amount),amount);
           assert.match(html,/aria-pressed="true"[^>]*>[^<]*(?:Monthly|मासिक)/);
           assert.ok(html.includes(language==='hi'?'3–5 डॉक्टर':'3–5 doctors'));
           assert.ok(html.includes(language==='hi'?'6–8 डॉक्टर':'6–8 doctors'));

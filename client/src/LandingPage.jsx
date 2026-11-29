@@ -60,7 +60,7 @@ const faq = [
   ["Will my reception team need extensive training?", "Reception, doctors and patients each have a focused workspace. During the pilot, we review your current process and agree on onboarding and staff guidance."],
   ["Can we move our existing records into OPDfy?", "Discuss your record format during the demo. Migration scope, data quality, permissions and any additional work must be reviewed before an import is agreed."],
   ["Does OPDfy guarantee a consultation time?", "No. Queue position updates live, but waiting time is an estimate. Consultation duration, priority cases and clinic operations can change the wait."],
-  ["How does the 14-day pilot work?", "Discuss your workflow, configure the pilot, then use OPDfy during daily operations for 14 days. Review the experience before choosing a plan. A one-time setup fee of ₹1,999 applies when you continue after the pilot. Tax treatment and subscription terms are confirmed during the demo."],
+  ["How does the 14-day pilot work?", "Discuss your workflow, configure the pilot, then use OPDfy during daily operations for 14 days. Review the experience before choosing a plan. Tax treatment and subscription terms are confirmed during the demo."],
   ["Are online payments included?", "OPDfy records payments collected at the clinic counter, including the selected payment method. This does not mean an integrated online payment gateway is included."],
 ];
 
@@ -179,10 +179,10 @@ export default function LandingPage() {
       </div>
       <div className="op-pricing-inclusions"><ShieldCheck size={20} aria-hidden="true" /><p><strong>{t("One connected product, on every plan.")}</strong>{t("All plans include the core Clinic Edition workflow. Benefits above highlight how each clinic size uses it; they are not feature restrictions.")}</p></div>
       <div className="op-pricing-onboarding">
-        <div><span className="op-pricing-detail-icon"><ClipboardCheck size={22} aria-hidden="true" /></span><div><h3>{t("One-time setup")}</h3><p>{t("Clinic configuration and staff onboarding, when you continue after the pilot.")}</p></div><strong className="op-setup-price">₹1,999</strong></div>
+        <div><span className="op-pricing-detail-icon"><ClipboardCheck size={22} aria-hidden="true" /></span><div><h3>{t("One-time setup")}</h3><p>{t("Clinic configuration and staff onboarding, when you continue after the pilot.")}</p></div><strong className="op-setup-price">₹0</strong></div>
         <div><span className="op-pricing-detail-icon"><CalendarCheck2 size={22} aria-hidden="true" /></span><div><h3>{t("14-Day Free Pilot")}</h3><p>{t("Try reception, doctor queues and the patient experience before choosing a subscription.")}</p></div></div>
       </div>
-      <p className="op-pricing-note">{t("The ₹1,999 setup fee is additional to the subscription and applies once. Annual totals cover 12 months and are paid upfront. Tax treatment and subscription terms will be confirmed during the demo.")}</p>
+      <p className="op-pricing-note">{t("")}</p>
     </div></section>
 
     <section className="op-section op-section-soft" id="questions" aria-labelledby="op-faq-title"><div className="op-container op-faq-grid"><div className="op-section-heading"><h2 id="op-faq-title">{t("A clear start,")}<br />{t("without the guesswork.")}</h2><p>{t("A few practical answers before you bring OPDfy into your clinic.")}</p><Link className="op-text-link" to="/faqs">{t("See all FAQs")}<ArrowRight size={17} aria-hidden="true" /></Link></div><div className="op-faq-list">{faq.map(([question, answer]) => <details key={question}><summary>{t(question)}<ChevronDown size={18} aria-hidden="true" /></summary><p>{t(answer)}</p></details>)}</div></div></section>
